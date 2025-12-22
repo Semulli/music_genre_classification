@@ -43,7 +43,6 @@ for genre in genres:
             print("🔥 ERROR:", file_path)
             print(e)
 
-# 🔥 HEADER
 columns = (
     ["zcr", "spectral_centroid"]
     + [f"mfcc_{i}" for i in range(1, 14)]
